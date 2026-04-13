@@ -29,7 +29,7 @@ packages = [
 ]
 
 install_requires = [
-    'azure-storage-blob>=2.1.0,<3',
+    'azure-storage-blob>=2.1.0,<13',
     'azure-storage-file>=2.1.0,<3',
     'bitstring>=3.1.9,<4',
     'click>=8.0.1,<9',
